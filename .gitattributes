@@ -1,0 +1,17 @@
+# Keep this file as LF too.
+.gitattributes text eol=lf
+
+# Keep TaskFlow source files with LF line endings across platforms.
+taskflow/** text=auto eol=lf
+taskflow/.env text eol=lf
+taskflow/.gitignore text eol=lf
+taskflow/*.md text eol=lf
+taskflow/**/*.py text eol=lf
+taskflow/**/*.js text eol=lf
+taskflow/**/*.jsx text eol=lf
+taskflow/**/*.css text eol=lf
+taskflow/**/*.html text eol=lf
+taskflow/**/*.json text eol=lf
+taskflow/**/*.yml text eol=lf
+taskflow/**/*.yaml text eol=lf
+taskflow/**/*.ini text eol=lf
